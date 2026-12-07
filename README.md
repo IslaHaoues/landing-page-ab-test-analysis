@@ -6,7 +6,7 @@ An analysis of a real A/B test in Python: data checks, significance, confidence 
 
 **Decision: don't ship the new page.** It converted slightly worse (11.88% vs 12.04%), the difference isn't statistically significant, and the best plausible uplift is under 1%.
 
-- **Memo:** [AB-Test-Result-Memo.pdf](AB-Test-Result-Memo.pdf) (the one-page decision for a non-technical reader)
+- **Memo:** [AB-Test-Result-Memo.pdf](AB-Test-Result-Memo.pdf) (the short decision memo for a non-technical reader)
 - **Notebook:** [landing_page_ab_test_analysis.ipynb](landing_page_ab_test_analysis.ipynb) (every step, with code)
 
 ## The problem

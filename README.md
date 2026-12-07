@@ -2,6 +2,8 @@
 
 An analysis of a real A/B test in Python: data checks, significance, confidence interval and test power, ending in a plain-English ship / don't-ship decision.
 
+> **Part of a three-project experimentation series:** [1. Find the problem: funnel teardown](https://github.com/IslaHaoues/babbel-funnel-teardown) → [2. Test a fix: live A/B test](https://github.com/IslaHaoues/parlivo_ab_test) → **3. Read the result: A/B test analysis** (this one) · [All projects](https://github.com/IslaHaoues)
+
 **Decision: don't ship the new page.** It converted slightly worse (11.88% vs 12.04%), the difference isn't statistically significant, and the best plausible uplift is under 1%.
 
 - **Memo:** [AB-Test-Result-Memo.pdf](AB-Test-Result-Memo.pdf) (the one-page decision for a non-technical reader)
